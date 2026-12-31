@@ -1,6 +1,6 @@
 # Loadline — Devpost submission copy (AQX Sports Analytics Data Bowl 5.0)
 
-Status: **ready to submit.** Event: AQX Sports Analytics Data Bowl 5.0 (`aqxanalyticsfive`), Devpost.
+Status: **SUBMITTED 31 Dec 2026 13:36 IST** — Devpost project https://devpost.com/software/loadline-ag5ois (project id 1617520, slug `loadline-ag5ois`, submission 1373111, state `published`; `list_hackathons` shows `registered` + `submitted`). Event: AQX Sports Analytics Data Bowl 5.0 (`aqxanalyticsfive`), Devpost.
 Deadline: **5 Jan 2027, 00:00 PT = 13:30 IST**. Registered solo on 31 Dec 2026 (`registration_id: 3584677`).
 Required submission items: working prototype + public GitHub source + project description. **No video, no ZIP, no custom questions** (`fields: []`).
 
@@ -134,7 +134,7 @@ React 19, TypeScript, Vite 6, Vitest 4, hand-built SVG, CSS, Fontsource (Fraunce
 - [x] Register solo on Devpost (`registration_id: 3584677`, rules + eligibility accepted by user).
 - [x] Build complete app; 9 unit tests pass; production build passes; desktop + mobile Firefox QA done.
 - [x] Screenshots captured in `docs/screenshots/`.
-- [ ] Secret/PII scan of tree + history; repo created PRIVATE and pushed.
-- [ ] Repo flipped public; GitHub Pages enabled; deploy workflow green; live URL 200 verified.
-- [ ] Devpost project created via MCP (name, tagline, description, built_with, links, thumbnail + gallery).
-- [ ] `submit_project` for `aqxanalyticsfive`; verify submitted state; update `STATE.md`.
+- [x] Secret/PII scan of tree + history; repo created PRIVATE and pushed (`7f7b31e`).
+- [x] Repo flipped public; GitHub Pages enabled; deploy workflow `52928248457` green; live URL https://vedantps-fr.github.io/loadline/ verified 200 + Firefox MCP smoke test.
+- [x] Devpost project created via MCP (id 1617520, slug `loadline-ag5ois`; name, tagline, description, built_with, links, thumbnail + 6 gallery images all uploaded HTTP 200).
+- [x] `submit_project` for `aqxanalyticsfive`: status **Submitted**, submission `1373111`, submitted_at `2026-12-31T03:06:38.159-05:00` (13:36 IST); `get_project` state `published`; `list_hackathons` relationships `["registered","submitted"]`; STATE.md updated.

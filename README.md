@@ -8,6 +8,7 @@ Built solo for the **AQX Sports Analytics Data Bowl 5.0** by **Vedant**.
 
 **Live demo:** https://vedantps-fr.github.io/loadline/
 **Repo:** https://github.com/vedantps-fr/loadline
+**Devpost:** https://devpost.com/software/loadline-ag5ois
 
 ## Screenshots
 
